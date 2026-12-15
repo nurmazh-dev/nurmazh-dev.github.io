@@ -1,0 +1,13 @@
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# Локальные и временные файлы
+*.log
+*.tmp
+.env
