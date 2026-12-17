@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qaiyn Barber</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4f0ea">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/content.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<p class="demo" data-t="demoBanner" hidden></p>
+
+<header class="top">
+  <a class="logo" href="#top" data-brand></a>
+  <div class="langs" role="group" aria-label="Language"></div>
+</header>
+
+<nav class="menu">
+  <a href="#services" data-t="navServices"></a>
+  <a href="#team" data-t="navTeam"></a>
+  <a href="#reviews" data-t="navReviews"></a>
+  <a href="#contacts" data-t="navContacts"></a>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <h1 data-t="heroTitle"></h1>
+    <p class="lead" data-t="heroText"></p>
+    <div class="actions">
+      <a class="btn" data-wa target="_blank" rel="noopener"><span class="wa-icon" aria-hidden="true"></span><span data-t="book"></span></a>
+      <a class="btn ghost" href="#services" data-t="seePrices"></a>
+    </div>
+    <ul class="facts">
+      <li data-t="fact1"></li>
+      <li data-t="fact2"></li>
+      <li data-t="fact3"></li>
+    </ul>
+  </section>
+
+  <section id="services">
+    <h2 data-t="servicesTitle"></h2>
+    <p class="note" data-t="servicesNote"></p>
+    <ul class="services" data-list="services"></ul>
+  </section>
+
+  <section id="team">
+    <h2 data-t="teamTitle"></h2>
+    <ul class="team" data-list="team"></ul>
+  </section>
+
+  <section id="gallery">
+    <h2 data-t="galleryTitle"></h2>
+    <ul class="gallery" data-list="gallery"></ul>
+  </section>
+
+  <section id="reviews">
+    <h2 data-t="reviewsTitle"></h2>
+    <ul class="reviews" data-list="reviews"></ul>
+  </section>
+
+  <section id="contacts">
+    <h2 data-t="contactsTitle"></h2>
+    <div class="contact-card">
+      <a class="map" data-map target="_blank" rel="noopener">
+        <span class="map-pin" aria-hidden="true"></span>
+        <span class="map-btn" data-t="openMap"></span>
+      </a>
+      <dl class="info">
+        <div><dt data-t="addressLabel"></dt><dd data-t="address"></dd></div>
+        <div><dt data-t="hoursLabel"></dt><dd data-t="hours"></dd></div>
+        <div><dt data-t="phoneLabel"></dt><dd><a data-phone></a></dd></div>
+        <div data-insta-row hidden><dt>Instagram</dt><dd><a data-insta target="_blank" rel="noopener"></a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2 data-t="ctaTitle"></h2>
+    <p data-t="ctaText"></p>
+    <a class="btn" data-wa target="_blank" rel="noopener"><span class="wa-icon" aria-hidden="true"></span><span data-t="book"></span></a>
+  </section>
+</main>
+
+<footer>
+  <p>© <span data-year></span> <span data-brand></span></p>
+  <p data-made-row hidden><span data-t="madeBy"></span> <a data-made target="_blank" rel="noopener"></a></p>
+</footer>
+
+<a class="sticky btn" data-wa target="_blank" rel="noopener"><span class="wa-icon" aria-hidden="true"></span><span data-t="book"></span></a>
+</body>
+</html>
