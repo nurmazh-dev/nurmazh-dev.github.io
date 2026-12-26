@@ -68,7 +68,7 @@
         <div class="body">
           <div class="head"><h3>ProTyping</h3><span class="status ready">Работает онлайн</span></div>
           <p>Сайт для тренировки слепой печати на русском и английском. В нём есть уроки, свободная практика, клавиатура с подсветкой пальцев и статистика. Сделан с помощью Claude.</p>
-          <p class="links"><a href="https://nurmazh-dev.github.io/ProTyping/">Открыть сайт</a><a href="https://github.com/nurmazh-dev/ProTyping">Код на GitHub</a></p>
+          <p class="links"><a href="https://nurmazh-dev.github.io/ProTyping/" data-item="protyping-site" data-label="ProTyping: сайт">Открыть сайт</a><a href="https://github.com/nurmazh-dev/ProTyping" data-item="protyping-code" data-label="ProTyping: код">Код на GitHub</a></p>
         </div>
       </article>
       <article class="card">
@@ -78,11 +78,23 @@
         </div>
       </article>
     </div>
+    <div class="recent" hidden>
+      <h3>Недавно просмотренные</h3>
+      <div class="recent-on">
+        <ul></ul>
+        <p>Список хранится только в вашем браузере.</p>
+        <button type="button" data-recent="clear">Очистить</button><button type="button" data-recent="off">Не запоминать</button>
+      </div>
+      <div class="recent-off" hidden>
+        <p>Сайт не запоминает, что вы открывали.</p>
+        <button type="button" data-recent="on">Включить снова</button>
+      </div>
+    </div>
   </section>
 
   <section id="contacts">
     <h2>Контакты</h2>
-    <p class="links"><a href="https://github.com/nurmazh-dev">github.com/nurmazh-dev</a></p>
+    <p class="links"><a href="https://github.com/nurmazh-dev" data-item="github" data-label="Профиль на GitHub">github.com/nurmazh-dev</a></p>
   </section>
 </main>
 <footer>2026</footer>
@@ -143,7 +155,7 @@
         <div class="body">
           <div class="head"><h3>ProTyping</h3><span class="status ready">Live</span></div>
           <p>A touch-typing trainer in Russian and English, with lessons, free practice, an on-screen keyboard that shows which finger to use, and statistics. Built with Claude.</p>
-          <p class="links"><a href="https://nurmazh-dev.github.io/ProTyping/">Open the site</a><a href="https://github.com/nurmazh-dev/ProTyping">Code on GitHub</a></p>
+          <p class="links"><a href="https://nurmazh-dev.github.io/ProTyping/" data-item="protyping-site" data-label="ProTyping: site">Open the site</a><a href="https://github.com/nurmazh-dev/ProTyping" data-item="protyping-code" data-label="ProTyping: code">Code on GitHub</a></p>
         </div>
       </article>
       <article class="card">
@@ -153,15 +165,28 @@
         </div>
       </article>
     </div>
+    <div class="recent" hidden>
+      <h3>Recently viewed</h3>
+      <div class="recent-on">
+        <ul></ul>
+        <p>This list stays in your browser.</p>
+        <button type="button" data-recent="clear">Clear</button><button type="button" data-recent="off">Turn off</button>
+      </div>
+      <div class="recent-off" hidden>
+        <p>The site does not remember what you open.</p>
+        <button type="button" data-recent="on">Turn on</button>
+      </div>
+    </div>
   </section>
 
   <section id="en-contacts">
     <h2>Contacts</h2>
-    <p class="links"><a href="https://github.com/nurmazh-dev">github.com/nurmazh-dev</a></p>
+    <p class="links"><a href="https://github.com/nurmazh-dev" data-item="github" data-label="GitHub profile">github.com/nurmazh-dev</a></p>
   </section>
 </main>
 <footer>2026</footer>
 </div>
 <script src="js/main.js"></script>
+<script src="js/recent.js"></script>
 </body>
 </html>
